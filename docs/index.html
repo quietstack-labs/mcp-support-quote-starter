@@ -1,18 +1,79 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MCP Support &amp; Quote Starter – Local MCP Server for Ticket Triage &amp; Quotes</title>
-<meta name="description" content="Zero-dependency local MCP server (Node.js 22+, stdio) for support ticket triage, quote calculation, support reply drafts and UTC daily counts by queue, category, priority and status, as CSV and Markdowns.">
-<link rel="canonical" href="https://quietstack-labs.github.io/mcp-support-quote-starter/"><meta property="og:type" content="website"><meta property="og:url" content="https://quietstack-labs.github.io/mcp-support-quote-starter/"><meta property="og:site_name" content="QuietStack Labs">
-<meta property="og:title" content="MCP Support &amp; Quote Starter"><meta property="og:description" content="Zero-dependency local MCP server (Node.js 22+, stdio) for support ticket triage, quote calculation, support reply drafts and UTC daily counts by queue, category, priority and status, as CSV and Markdowns."><meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MCP Support & Quote Starter Kit","applicationCategory":"DeveloperApplication","operatingSystem":"Any (Node.js 22+)","url":"https://quietstack-labs.github.io/mcp-support-quote-starter/","offers":{"@type":"Offer","price":"49","priceCurrency":"USD","url":"https://playmaster72.gumroad.com/l/mcp-support-quote-starter"}}</script>
-<style>body{margin:0;font:16px/1.6 system-ui,sans-serif;background:#fafafa;color:#1a1a1a}main{max-width:720px;margin:0 auto;padding:32px 16px}code{background:#eee;padding:1px 5px;border-radius:4px}a.btn{display:inline-block;background:#111;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;margin:8px 8px 8px 0}a.alt{background:#fff;color:#111;border:1px solid #111}@media(prefers-color-scheme:dark){body{background:#121212;color:#eee}code{background:#2a2a2a}a.btn{background:#eee;color:#111}a.alt{background:#121212;color:#eee;border-color:#eee}}</style></head>
-<body><main><h1>MCP Support &amp; Quote Starter</h1>
-<p>Zero-dependency local MCP server (Node.js 22+, stdio) for support ticket triage, quote calculation, support reply drafts and UTC daily counts by queue, category, priority and status, as CSV and Markdowns. No npm dependencies, API keys, network calls, persistent storage or email delivery.</p>
-<p><a class="btn" href="https://playmaster72.gumroad.com/l/mcp-support-quote-starter">Get the kit on Gumroad – $49</a><a class="btn alt" href="https://github.com/quietstack-labs/mcp-support-quote-starter">Source on GitHub</a></p>
-<h2>Four MCP tools</h2><ul>
-<li><code>classify_ticket</code>: rule-based category, priority, reason and SLA target</li>
-<li><code>calculate_quote</code>: multi-currency quote (USD, EUR, GBP, KRW, JPY, …) with discount and tax/VAT in basis points</li>
-<li><code>draft_support_reply</code>: English or Korean resolution/quote reply template using your facts verbatim</li>
-<li><code>summarize_daily_tickets</code>: UTC daily counts by queue, category, priority and status, as CSV and Markdown</li></ul>
-<h2>Run</h2><p>Node.js 22+, MCP 2025-11-25 over stdio. <code>npm test</code> runs 12 unit tests and two real-process stdio tests. Point your client's <code>mcpServers</code> entry at <code>node src/server.js</code>.</p>
-<p>The Gumroad ZIP includes a buyer license for internal and paid client work.</p>
-<p><a class="btn" href="https://playmaster72.gumroad.com/l/mcp-support-quote-starter">Buy the kit – $49</a></p></main></body></html>
+<meta name="description" content="Zero-dependency local MCP server (Node.js 22+, stdio) for support ticket triage, quote calculation, support reply drafts and UTC daily counts by queue, category, priority and status, as CSV and Markdown.">
+<link rel="canonical" href="https://quietstack-labs.github.io/mcp-support-quote-starter/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://quietstack-labs.github.io/mcp-support-quote-starter/">
+<meta property="og:site_name" content="QuietStack Labs">
+<meta property="og:title" content="MCP Support &amp; Quote Starter – Zero-Dep Local MCP Server">
+<meta property="og:description" content="Zero-dependency local MCP server (Node.js 22+, stdio) for support ticket triage, multi-currency quote calculation, EN/KO reply drafts, and UTC daily CSV/Markdown reports.">
+<meta property="og:image" content="https://quietstack-labs.github.io/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://quietstack-labs.github.io/social.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MCP Support & Quote Starter Kit","applicationCategory":"DeveloperApplication","operatingSystem":"Any (Node.js 22+)","url":"https://quietstack-labs.github.io/mcp-support-quote-starter/","offers":{"@type":"Offer","price":"29.40","priceCurrency":"USD","url":"https://playmaster72.gumroad.com/l/mcp-support-quote-starter?offer_code=CYBER40"}}</script>
+<script defer src="https://analytics.ratingplay.cc/script.js" data-website-id="f09cc432-5fee-4ad2-9967-1f3184823564"></script>
+<style>
+body{margin:0;font:16px/1.6 system-ui,-apple-system,sans-serif;background:#fafafa;color:#1a1a1a}
+.cyber-bar{background:#111827;color:#f9fafb;text-align:center;padding:8px 12px;font-size:13px}
+.cyber-bar code{background:#1f2937;color:#34d399;padding:2px 6px;border-radius:4px;font-weight:700}
+main{max-width:760px;margin:0 auto;padding:32px 16px}
+code{background:#eee;padding:1px 5px;border-radius:4px;font-size:14px}
+pre{background:#111827;color:#e5e7eb;padding:14px 16px;border-radius:10px;overflow-x:auto;font-size:13px;line-height:1.5}
+a.btn{display:inline-block;background:#0f766e;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:600;margin:8px 8px 8px 0}
+a.alt{background:#fff;color:#111;border:1px solid #cbd5e1}
+.kit-preview{margin:20px 0;background:#fff;border:1px solid #d1d5db;border-radius:10px;padding:14px 16px}
+.kit-preview summary{cursor:pointer;font-weight:700}
+.kit-preview ul{margin:10px 0 12px 18px;padding:0;font-size:14px}
+.foot{margin-top:32px;padding-top:18px;border-top:1px solid #e5e7eb;font-size:14px;color:#52525b}
+.foot a{color:#0f766e}
+@media(prefers-color-scheme:dark){
+  body{background:#0f1117;color:#e5e7eb}
+  code{background:#1f2937;color:#e5e7eb}
+  a.btn{background:#14b8a6;color:#042f2e}
+  a.alt{background:#181c26;color:#e5e7eb;border-color:#334155}
+  .kit-preview{background:#161b26;border-color:#2d3648}
+  .foot{border-color:#262d3d;color:#9ca3af}
+  .foot a{color:#5eead4}
+}
+</style></head>
+<body>
+<div class="cyber-bar"><strong>Cyber Week:</strong> 40% OFF through Dec 2 with code <code>CYBER40</code> — <s>$49</s> <strong>$29.40</strong> (auto-applied at checkout).</div>
+<main>
+<h1>MCP Support &amp; Quote Starter</h1>
+<p>Zero-dependency local MCP server (Node.js 22+, stdio, MCP 2025-11-25) for support ticket triage, exact minor-unit quote calculation, English/Korean reply drafts, and UTC daily counts by queue, category, priority and status as CSV &amp; Markdown. No npm dependencies, API keys, network calls, or external storage.</p>
+<p>
+  <a class="btn" href="https://playmaster72.gumroad.com/l/mcp-support-quote-starter?offer_code=CYBER40" target="_blank" rel="noopener" data-umami-event="gumroad-click">Get the Kit — <s>$49</s> $29.40 (40% OFF · CYBER40) ↗</a>
+  <a class="btn alt" href="https://github.com/quietstack-labs/mcp-support-quote-starter">Source on GitHub</a>
+  <a class="btn alt" href="https://x.com/intent/tweet?text=Zero-dependency%20Node%2022%2B%20local%20MCP%20server%20for%20ticket%20triage%2C%20exact%20minor-unit%20quotes%20%26%20EN%2FKO%20support%20replies%20%40QuietStackLab&amp;url=https%3A%2F%2Fquietstack-labs.github.io%2Fmcp-support-quote-starter%2F" target="_blank" rel="noopener" data-umami-event="share-x">Share on X ↗</a>
+</p>
+<h2>Four MCP tools</h2>
+<ul>
+  <li><code>classify_ticket</code>: rule-based category, priority, reason and SLA target</li>
+  <li><code>calculate_quote</code>: multi-currency quote (USD, EUR, GBP, KRW, JPY, …) in exact integer minor units with discount and tax/VAT in basis points</li>
+  <li><code>draft_support_reply</code>: English or Korean resolution/quote reply template using your facts verbatim</li>
+  <li><code>summarize_daily_tickets</code>: UTC daily counts by queue, category, priority and status, as CSV and Markdown</li>
+</ul>
+<details class="kit-preview" open data-umami-event="kit-preview">
+  <summary>Inspect inside mcp-support-quote-starter-v1.0.zip (7 verified files + real MCP stdio config)</summary>
+  <ul>
+    <li><code>src/server.js</code> &amp; <code>src/tools.js</code> — editable ESM source implementing all 4 MCP 2025-11-25 tools</li>
+    <li><code>test/tools.test.js</code> &amp; <code>test/stdio.test.js</code> — 12 unit tests + 2 real-process end-to-end stdio tests</li>
+    <li><code>README.md</code>, <code>LICENSE.txt</code> (commercial internal &amp; client-work license), <code>package.json</code> (+ <code>CUSTOM_SETUP_GUIDE.md</code> in $149 → $89.40 Commercial tier)</li>
+  </ul>
+  <pre>{
+  "mcpServers": {
+    "support-quote": { "command": "node", "args": ["./src/server.js"] }
+  }
+}
+// calculate_quote({ currency: "USD", items: [{ name: "Annual Plan", qty: 2, unitMinor: 4900 }], discountBps: 1000, taxBps: 800 })
+// =&gt; { subtotalMinor: 9800, discountMinor: 980, taxMinor: 706, totalMinor: 9526, formattedTotal: "$95.26" }</pre>
+</details>
+<h2>Run locally in 30 seconds</h2>
+<p>Node.js 22+, MCP 2025-11-25 over stdio. <code>npm test</code> runs all 14 tests with zero <code>npm install</code>. Point your client's <code>mcpServers</code> entry at <code>node src/server.js</code>.</p>
+<p>Instant ZIP download via Gumroad includes a buyer license for internal business use and paid client work.</p>
+<p><a class="btn" href="https://playmaster72.gumroad.com/l/mcp-support-quote-starter?offer_code=CYBER40" target="_blank" rel="noopener" data-umami-event="gumroad-click">Buy Starter Kit — <s>$49</s> $29.40 (CYBER40) ↗</a></p>
+<footer class="foot">
+  More MCP tools: <a href="https://quietstack-labs.github.io/mcp-automation-starter/">MCP Automation Starter</a> · <a href="https://quietstack-labs.github.io/ai-ops-mcp-pack/">AI Ops &amp; MCP Prompt Pack</a> · <a href="https://quietstack-labs.github.io/">All QuietStack Kits</a><br>
+  Feedback: <a href="https://github.com/quietstack-labs/mcp-support-quote-starter/issues" target="_blank" rel="noopener" data-umami-event="feedback-click">GitHub Issues</a> · <a href="mailto:admin@ratingplay.cc?subject=MCP%20Support%20Quote%20Starter%20Feedback" data-umami-event="feedback-click">Email</a>
+</footer>
+</main></body></html>
