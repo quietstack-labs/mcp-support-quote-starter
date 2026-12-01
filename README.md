@@ -102,6 +102,6 @@ The report contains one included ticket and one outside the window. CSV uses CRL
 
 ## Buyer license
 
-Both tiers permit internal business use, modifications, paid client work and delivery within client implementations under `LICENSE.txt`. Keep the license with client copies. The setup guide is a separate download in the Commercial + Setup Guide tier.
+`LICENSE.txt` permits internal business use, modifications, paid client work and delivery within client implementations. Keep the license with client copies.
 
 Buy a license: [https://quietstacklabs.gumroad.com/l/mcp-support-quote-starter](https://quietstacklabs.gumroad.com/l/mcp-support-quote-starter)
