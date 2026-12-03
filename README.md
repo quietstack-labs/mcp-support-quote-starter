@@ -4,6 +4,8 @@ Run a local MCP server for ticket triage, quote calculations, support email draf
 
 > 💼 **Get the packaged kit on Gumroad:** [MCP Support & Quote Starter Kit ($49)](https://quietstacklabs.gumroad.com/l/mcp-support-quote-starter) — ZIP with buyer license for internal and paid client work.
 
+> **Pro pre-sale:** price book, saved-reply library and ticket reports are coming as Pro. Founding members pay $29 once; it ships by January 2, 2027 or everyone is refunded in full on January 3. [Details on the free tool page](https://mcp-support-quote.pages.dev/?utm_source=github&utm_campaign=ps1).
+
 ## Run and connect
 
 Use **Node.js 22 or later** and npm for the test command. The server supports **MCP 2025-11-25 over stdio**. Extract the ZIP and open a terminal in the folder containing `package.json`.
